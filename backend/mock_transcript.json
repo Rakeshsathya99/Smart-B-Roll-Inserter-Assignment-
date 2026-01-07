@@ -1,0 +1,24 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "Aaj hum baat karenge street food ke baare mein."
+    },
+    {
+      "start": 5.0,
+      "end": 9.2,
+      "text": "Street food tasty hota hai, lekin hygiene ka dhyan rakhna zaroori hai."
+    },
+    {
+      "start": 10.0,
+      "end": 15.0,
+      "text": "Kabhi kabhi khula khana health ke liye risky ho sakta hai."
+    },
+    {
+      "start": 16.0,
+      "end": 22.0,
+      "text": "Isliye hamesha clean aur trusted jagah se khana choose karein."
+    }
+  ]
+}
